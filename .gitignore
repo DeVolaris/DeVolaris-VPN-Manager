@@ -1,0 +1,166 @@
+# ==========================================================
+# DeVolaris VPN Manager
+# .gitignore
+# Version: 1.0.1
+# Purpose: protect generated VPN configs, secrets, logs,
+# build artifacts, temp files and local environment data.
+# ==========================================================
+
+# ----------------------------
+# OS / Editor files
+# ----------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.temp
+*~
+*.bak
+*.backup
+*.orig
+
+# ----------------------------
+# Logs
+# ----------------------------
+*.log
+logs/
+log/
+*.out
+*.err
+
+# ----------------------------
+# Runtime / temp
+# ----------------------------
+tmp/
+temp/
+.cache/
+.cache-*/
+*.pid
+*.lock
+
+# ----------------------------
+# Environment / secrets
+# ----------------------------
+.env
+.env.*
+!.env.example
+*.secret
+*.secrets
+secrets/
+private/
+credentials/
+tokens/
+*.token
+*.key
+*.pem
+*.crt
+*.csr
+*.p12
+*.pfx
+*.jks
+
+# ----------------------------
+# VPN generated client configs
+# ----------------------------
+*.ovpn
+*.conf.client
+client-*.conf
+clients/
+generated/
+exports/
+output/
+
+# WireGuard generated configs
+wg0.conf
+wg-*.conf
+wireguard-client-*.conf
+*.wg.conf
+
+# OpenVPN generated configs / PKI / EasyRSA runtime
+pki/
+easy-rsa/pki/
+EasyRSA-*/
+ca.key
+server.key
+client.key
+tc.key
+dh.pem
+crl.pem
+index.txt
+serial
+*.req
+
+# ----------------------------
+# Archives / build packages
+# ----------------------------
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.gz
+dist/
+build/
+release/
+releases/
+
+# Keep GitHub release docs if needed
+!README.md
+!LICENSE
+!CHANGELOG.md
+
+# ----------------------------
+# Checksums / generated manifests
+# ----------------------------
+MANIFEST.SHA256
+*.sha256
+*.sha512
+checksums.txt
+
+# ----------------------------
+# Local test artifacts
+# ----------------------------
+sandbox/
+test-output/
+coverage/
+*.test.log
+
+# ----------------------------
+# Linux package/build artifacts
+# ----------------------------
+*.deb
+*.rpm
+*.apk
+
+# ----------------------------
+# Python helper artifacts, if used later
+# ----------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# ----------------------------
+# Node helper artifacts, if UI added later
+# ----------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ----------------------------
+# Do not ignore source installer scripts
+# ----------------------------
+!*.sh
+!modules/**/*.sh
+!README.md
+!modules/**/README.md
