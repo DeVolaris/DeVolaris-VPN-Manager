@@ -9,7 +9,7 @@
 ## Головний файл
 
 ```bash
-vpnmanager-install.sh
+wget https://raw.githubusercontent.com/DeVolaris/DeVolaris-VPN-Manager/refs/heads/main/vpnmanager-install.sh -O vpnmanager-install.sh && bash vpnmanager-install.sh
 ```
 
 Скрипт є автономним: він містить embedded payload-и OpenVPN/WireGuard у base64, витягує їх у `/tmp/dev-vpn-manager`, перевіряє `SHA256`, виконує `bash -n` і тільки після цього запускає вибраний installer/manager.
