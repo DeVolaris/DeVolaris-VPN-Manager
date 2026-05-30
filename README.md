@@ -9,6 +9,14 @@
 ## Головний файл
 
 ```bash
+git clone https://github.com/DeVolaris/DeVolaris-VPN-Manager.git && \
+  cd DeVolaris-VPN-Manager && chmod +x vpnmanager-install.sh && \
+  bash vpnmanager-install.sh
+```
+
+або 
+
+```bash
 wget https://raw.githubusercontent.com/DeVolaris/DeVolaris-VPN-Manager/refs/heads/main/vpnmanager-install.sh -O vpnmanager-install.sh && \
   bash vpnmanager-install.sh
 ```
